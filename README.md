@@ -102,26 +102,23 @@ View spending records date-wise and category-wise.
 
 Monitor total expenses and recent spending activity.
 
-📂 Project Structure
+## 📂 Project Structure
 
-Spending-Tracker/
-│
-├── src/
-│   ├── db/
-│   │   ├── Dbconnect.java
-│   │   └── db.properties.example
-│   │
-│   └── gui/
-│       ├── SpendingTracker.java
-│       ├── Category.java
-│       ├── ViewSpending.java
-│       └── *.form
-│
-├── nbproject/
-├── test/
-├── build.xml
-├── manifest.mf
-└── README.md
+    Spending-Tracker/
+    ├── src/
+    │   ├── db/
+    │   │   ├── Dbconnect.java
+    │   │   └── db.properties.example
+    │   └── gui/
+    │       ├── SpendingTracker.java
+    │       ├── Category.java
+    │       ├── ViewSpending.java
+    │       └── *.form
+    ├── nbproject/
+    ├── test/
+    ├── build.xml
+    ├── manifest.mf
+    └── README.md
 
 🔮 Future Improvements
 
